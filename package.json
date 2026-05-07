@@ -1,0 +1,19 @@
+{
+  "name": "swiftee-automation",
+  "version": "1.0.0",
+  "description": "Automation for Swiftee",
+  "license": "ISC",
+  "author": "Vidit Vats",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "electron": "^41.3.0",
+    "playwright": "^1.59.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
